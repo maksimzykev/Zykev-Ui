@@ -1,14 +1,14 @@
 local library =
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/maksimzykev/Zykev-Ui/refs/heads/main/source.lua"))()
-local venyx = library.new("Clown Hub v2.6 Paid leaked by zasussy ig")
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/maksimzykev/Zykev-Ui/refs/heads/main/ui.lua"))()
+local venyx = library.new("ZYKEV ROBLOX | Hoàng Đình Vũ")
 
 local themes = {
-    Background = Color3.fromRGB(24, 24, 24),
-    Glow = Color3.fromRGB(255, 255, 255),
-    Accent = Color3.fromRGB(44, 44, 44),
-    LightContrast = Color3.fromRGB(57, 57, 57),
-    DarkContrast = Color3.fromRGB(0, 0, 0),
-    TextColor = Color3.fromRGB(163, 163, 163)
+    Background = Color3.fromRGB(12, 18, 30),
+    Glow = Color3.fromRGB(110, 220, 255),
+    Accent = Color3.fromRGB(35, 115, 165),
+    LightContrast = Color3.fromRGB(38, 53, 72),
+    DarkContrast = Color3.fromRGB(7, 11, 20),
+    TextColor = Color3.fromRGB(235, 245, 255)
 }
 
 local uiPages = {}
@@ -16,20 +16,20 @@ local uiSecs = {}
 
 local varbs = {}
 
-uiPages.page = venyx:addPage("Ui", 5012544693)
-uiPages.page2 = venyx:addPage("Main", 5012544693)
-uiPages.page3 = venyx:addPage("Ct Characters", 5012544693)
-uiPages.page4 = venyx:addPage("Ct Attacks", 5012544693)
-uiPages.page6 = venyx:addPage("Paid things", 5012544693)
-uiPages.page7 = venyx:addPage("Mics", 5012544693)
-uiPages.page8 = venyx:addPage("Custom Things", 5012544693)
+uiPages.page = venyx:addPage("Dashboard", 5012544693)
+uiPages.page2 = venyx:addPage("Player", 5012544693)
+uiPages.page3 = venyx:addPage("Characters", 5012544693)
+uiPages.page4 = venyx:addPage("Combat", 5012544693)
+uiPages.page6 = venyx:addPage("Premium", 5012544693)
+uiPages.page7 = venyx:addPage("Utilities", 5012544693)
+uiPages.page8 = venyx:addPage("Customization", 5012544693)
 uiPages.page5 = venyx:addPage("Credits", 5012544693)
 
 uiSecs.opstuffs1 = uiPages.page7:addSection("Custom Lock On(It's NOT done yet)")
 uiSecs.stuffs = uiPages.page7:addSection("Another Stuffs")
 uiSecs.susmap1 = uiPages.page7:addSection("Secret map in soulshatters")
 uiSecs.dmgmodule = uiPages.page7:addSection("Damage Module")
-uiSecs.ui = uiPages.page:addSection("Graphical Interface")
+uiSecs.ui = uiPages.page:addSection("ZYKEV ROBLOX | Dashboard")
 uiSecs.place = uiPages.page:addSection("Game")
 uiSecs.place3 = uiPages.page:addSection("Music not Loop")
 uiSecs.place5 = uiPages.page:addSection("Music Loop")
@@ -56,7 +56,8 @@ uiSecs.sschara = uiPages.page4:addSection("StoryShift Chara")
 uiSecs.delta = uiPages.page4:addSection("Delta Sans")
 uiSecs.frisk = uiPages.page4:addSection("Undertale Frisk")
 uiSecs.nsans = uiPages.page4:addSection("Undertale New Sans")
-uiSecs.place0 = uiPages.page4:addSection("XTale")
+
+uiSecs.place0 = uiPages.page4:addSection("XTale")
 uiSecs.place6 = uiPages.page4:addSection("Others")
 uiSecs.place4 = uiPages.page6:addSection("Paid Guis")
 uiSecs.secretchar = uiPages.page6:addSection("My Own Custom Characters")
@@ -115,7 +116,8 @@ uiSecs.dmgmodule:addSlider(
     100,
     function(vec)
          vector = vec
-    end
+
+    end
 )
 
 uiSecs.dmgmodule:addKeybind(
@@ -174,7 +176,8 @@ uiSecs.main6:addButton(
              wait(1)
              game.Players.LocalPlayer.Character.Head.HealthBar.Frame.PName:Destroy()
          end
-          if chrs == "UNDERTALE Frisk" then
+
+          if chrs == "UNDERTALE Frisk" then
               game.StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.Chat, true)
               game.Players.LocalPlayer.PlayerGui.CharacterSelection.Character.Value =
 "Frisk"
@@ -233,7 +236,8 @@ uiSecs.main6:addButton(
          if chrs == "Xtale Sans/Chara" then
              game.StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.Chat, true)
              game.Players.LocalPlayer.PlayerGui.CharacterSelection.Character.Value =
-"XSans"
+
+"XSans"
             wait(1)
             game.Players.LocalPlayer.Character.Head.HealthBar.Frame.PName:Destroy()
         end
@@ -292,7 +296,8 @@ uiSecs.betty:addKeybind(
          local Event = game:GetService("ReplicatedStorage").Remotes.BettyMoves
          Event:InvokeServer(A_1)
     end,
-    function()
+
+    function()
     end
 )
 
@@ -351,7 +356,8 @@ uiSecs.betty:addKeybind(
          }
          local Event = game:GetService("ReplicatedStorage").Remotes.BettyMoves
          Event:InvokeServer(A_1)
-    end,
+
+    end,
     function()
     end
 )
@@ -410,7 +416,8 @@ uiSecs.betty:addKeybind(
          local A_1 = {
              [1] = getrenv()._G.Pass,
              [2] = "ScytheDash"
-        }
+
+        }
         local Event = game:GetService("ReplicatedStorage").Remotes.BettyMoves
         Event:InvokeServer(A_1)
     end,
@@ -469,7 +476,8 @@ uiSecs.betty:addKeybind(
          Event:InvokeServer(A_1)
          local A_1 = {
              [1] = getrenv()._G.Pass,
-            [2] = "BettySpikeProjectile",
+
+            [2] = "BettySpikeProjectile",
             [3] = "Release"
         }
         local Event = game:GetService("ReplicatedStorage").Remotes.BettyMoves
@@ -528,7 +536,8 @@ uiSecs.main3:addButton(
 
 uiSecs.delta:addKeybind(
     "Block Breaker",
-    nil,
+
+    nil,
     function()
          local A_1 = {
              [1] = getrenv()._G.Pass,
@@ -587,7 +596,8 @@ uiSecs.delta:addKeybind(
     end,
     function()
     end
-)
+
+)
 
 uiSecs.delta:addKeybind(
     "Blaster 2",
@@ -646,7 +656,8 @@ uiSecs.sschara:addKeybind(
          }
          local Event = game:GetService("ReplicatedStorage").Remotes.SFCharaMoves
          Event:InvokeServer(A_1)
-    end,
+
+    end,
     function()
     end
 )
@@ -705,7 +716,8 @@ uiSecs.sschara:addKeybind(
     "4 Blaster",
     nil,
     function()
-        local A_1 = {
+
+        local A_1 = {
             [1] = getrenv()._G.Pass,
             [2] = "ChaosBusterBlasters",
             [3] = "SummonFour",
@@ -764,7 +776,8 @@ uiSecs.nsans:addKeybind(
     function()
     end
 )
-uiSecs.nsans:addKeybind(
+
+uiSecs.nsans:addKeybind(
     "Blaster 2",
     nil,
     function()
@@ -822,7 +835,8 @@ uiSecs.nsans:addKeybind(
     end,
     function()
     end
-)
+
+)
 
 uiSecs.nsans:addKeybind(
     "Special 2",
@@ -881,7 +895,8 @@ uiSecs.asriel:addKeybind(
              [1] = getrenv()._G.Pass,
              [2] = "ShockerBreaker",
              [3] = "Start",
-            [4] = " II"
+
+            [4] = " II"
         }
         local Event = game:GetService("ReplicatedStorage").Remotes.AsrielMoves
         Event:InvokeServer(A_1)
@@ -940,7 +955,8 @@ uiSecs.asriel:addKeybind(
     function()
     end
 )
-uiSecs.undyne:addKeybind(
+
+uiSecs.undyne:addKeybind(
     "Spears Barrage",
     nil,
     function()
@@ -998,7 +1014,8 @@ uiSecs.undyne:addKeybind(
     function()
          local A_1 = {
              [1] = getrenv()._G.Pass,
-            [2] = "Spear",
+
+            [2] = "Spear",
             [3] = "SpawnGround2"
         }
         local Event = game:GetService("ReplicatedStorage").Remotes.UndyneMoves
@@ -1057,7 +1074,8 @@ uiSecs.frisk:addKeybind(
 
 uiSecs.frisk:addKeybind(
     "Air Slashes",
-    nil,
+
+    nil,
     function()
          local A_1 = {
              [1] = getrenv()._G.Pass,
@@ -1088,7 +1106,7 @@ uiSecs.frisk:addKeybind(
 uiSecs.ui:addButton(
     "Destroy Gui",
     function()
-        game.CoreGui["Clown Hub v2.6 Paid (Bonus 2)"]:Destroy()
+        game.CoreGui["ZYKEV ROBLOX | Hoàng Đình Vũ"]:Destroy()
     end
 )
 
@@ -1116,7 +1134,8 @@ uiSecs.place2:addKeybind(
 )
 
 uiSecs.place2:addKeybind(
-    "Justice Projective",
+
+    "Justice Projective",
     nil,
     function()
          local LockOn =
@@ -1175,7 +1194,8 @@ game:GetService("ReplicatedStorage").Remotes.CharaMoves:InvokeServer(unpack(args
 
 uiSecs.place2:addKeybind(
     "Knife Projective",
-    nil,
+
+    nil,
     function()
          local LockOn =
 game.Players.LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
@@ -1234,7 +1254,8 @@ uiSecs.place2:addKeybind(
     function()
     end
 )
-uiSecs.place2:addButton(
+
+uiSecs.place2:addButton(
     "Knife Shield(Enable)",
     function()
         local A_1 = {
@@ -1292,7 +1313,8 @@ game.Players.LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
          end
          local A_1 = {
              [1] = getrenv()._G.Pass,
-             [2] = "PatienceAttack2",
+
+             [2] = "PatienceAttack2",
              [3] = r2.p,
              [4] =
 game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
@@ -1351,7 +1373,8 @@ uiSecs.place2:addKeybind(
 uiSecs.place2:addKeybind(
     "Special hell slash",
     nil,
-    function()
+
+    function()
          local A_1 = {
              [1] = getrenv()._G.Pass,
              [2] = "SpecialHell2"
@@ -1410,7 +1433,8 @@ game:GetService("ReplicatedStorage").Remotes.CharaMoves:InvokeServer(unpack(args
 
 uiSecs.place2:addKeybind(
     "Orange Projective",
-    nil,
+
+    nil,
     function()
          local LockOn =
 game.Players.LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
@@ -1469,7 +1493,8 @@ game:GetService("ReplicatedStorage").Animations.HurtAnimations.Knockback2,
                   ["Sound"] = game:GetService("ReplicatedStorage").Sounds.Knockback,
                   ["Damage"] = 40
              }
-        }
+
+        }
 
 
 game:GetService("ReplicatedStorage").Remotes.Damage:InvokeServer(unpack(args))
@@ -1528,7 +1553,8 @@ game:service("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value,
                  ["HitEffect"] = "BurstEffect",
                  ["HurtAnimation"] =
 game:GetService("ReplicatedStorage").Animations.HurtAnimations.Knockback2,
-                ["Velocity"] = Vector3.new(0, -50, 0),
+
+                ["Velocity"] = Vector3.new(0, -50, 0),
                 ["HitTime"] = 2.5,
                 ["CombatInv"] = true,
                 ["Sound"] = game:GetService("ReplicatedStorage").Sounds.Knockback,
@@ -1587,7 +1613,8 @@ game:GetService("ReplicatedStorage").Remotes.Damage:InvokeServer(unpack(args))
         k:AdjustSpeed(2)
         local args = {
             [1] = getrenv()._G.Pass,
-            [2] =
+
+            [2] =
 game:service("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value,
             [3] = {
                 ["Type"] = "Knockback",
@@ -1646,7 +1673,8 @@ game:GetService("ReplicatedStorage").Remotes.Damage:InvokeServer(unpack(args))
         }
         local Event = game:GetService("ReplicatedStorage").Remotes.Events
         Event:FireServer(A_1)
-        local Anim = Instance.new("Animation")
+
+        local Anim = Instance.new("Animation")
         Anim.AnimationId = "rbxassetid://4920871999"
         local k = game.Players.LocalPlayer.Character.Humanoid:LoadAnimation(Anim)
         k:Play()
@@ -1705,7 +1733,8 @@ game:GetService("ReplicatedStorage").Animations.HurtAnimations.Knockback2,
 game:GetService("ReplicatedStorage").Remotes.Damage:InvokeServer(unpack(args))
 
         local A_1 = {
-            [1]   =   getrenv()._G.Pass,
+
+            [1]   =   getrenv()._G.Pass,
             [2]   =   "Chatted",
             [3]   =   "Muda Muda Muda Muda",
             [4]   =   Color3.new(0, 255, 100)
@@ -1764,7 +1793,8 @@ game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame.lookVector * 173.2,
     end,
     function()
     end
-)
+
+)
 
 uiSecs.place0:addKeybind(
     "OverWrite Heal",
@@ -1823,7 +1853,8 @@ uiSecs.place0:addKeybind(
          }
          local Event = game:GetService("ReplicatedStorage").Remotes.XSansMoves
          Event:InvokeServer(A_1)
-    end,
+
+    end,
     function()
     end
 )
@@ -1882,7 +1913,8 @@ uiSecs.place0:addKeybind(
              [2] = "XCharaKnifeSpecial2"
          }
          local Event = game:GetService("ReplicatedStorage").Remotes.XSansMoves
-         Event:InvokeServer(A_1)
+
+         Event:InvokeServer(A_1)
     end,
     function()
     end
@@ -1941,7 +1973,8 @@ uiSecs.place0:addKeybind(
     nil,
     function()
          local A_1 = {
-            [1] = getrenv()._G.Pass,
+
+            [1] = getrenv()._G.Pass,
             [2] = "Overwrite",
             [3] = "OverwriteKnives"
         }
@@ -1999,7 +2032,8 @@ uiSecs.place3:addButton(
         KG:Play()
     end
 )
-uiSecs.place3:addButton(
+
+uiSecs.place3:addButton(
     "Gospel Remix",
     function()
         --Music
@@ -2058,7 +2092,8 @@ uiSecs.place3:addButton(
         KG:Play()
     end
 )
-uiSecs.place3:addButton(
+
+uiSecs.place3:addButton(
     "Manifest but everyone sing it",
     function()
         --Music
@@ -2116,7 +2151,8 @@ uiSecs.place5:addButton(
         KG.Looped = true
         KG:Play()
     end
-)
+
+)
 
 uiSecs.place5:addButton(
     "Galaxy Collapse",
@@ -2175,7 +2211,8 @@ uiSecs.place5:addButton(
         KG.SoundId = "rbxassetid://1326552262"
         KG.Looped = true
         KG:Play()
-    end
+
+    end
 )
 
 uiSecs.place5:addButton(
@@ -2234,7 +2271,8 @@ L_6_forvar2.Backpack:ClearAllChildren()
 in pairs(L_10_:GetChildren()) do
                                                           if L_12_forvar2:IsA("Tool")
 then
-                                                                              L_12_forvar2:Destroy()
+
+                                                                              L_12_forvar2:Destroy()
                                                                         end
                                                                   end
                                                                   L_10_.HumanoidRootPart.CFrame =
@@ -2293,7 +2331,8 @@ L_17_.HumanoidRootPart.CFrame = CFrame.new(L_3_)
                                           if L_15_ then
                                           else
                                                warn("Unnormal error: " .. L_16_)
-                                              end
+
+                                              end
                                         end
                                     )
                               end
@@ -2352,7 +2391,8 @@ ab6d3/raw/6bcce0f3deac1dac82999bdec7b523c69e294bbf/tcssskidded",
 )
 
 uiSecs.place4:addButton(
-    "Shatter-Core Hub",
+
+    "Shatter-Core Hub",
     function()
         loadstring(
             game:HttpGet("https://raw.githubusercontent.com/LiterallyATrueClown/
@@ -2411,7 +2451,8 @@ game:GetService("ReplicatedStorage").Animations.HurtAnimations.Stunned,
                  ["HitTime"] = 2.5,
                  ["Sound"] = game:GetService("ReplicatedStorage").Sounds.Punch,
                  ["Damage"] = 1
-            }
+
+            }
         }
 
 game:GetService("ReplicatedStorage").Remotes.Damage:InvokeServer(unpack(args))
@@ -2470,7 +2511,8 @@ uiSecs.main:addButton(
 
 uiSecs.main:addButton(
     "High Dmg Ut!Frisk(Lv 20)",
-    function()
+
+    function()
         loadstring(
             game:HttpGet(
 
@@ -2529,7 +2571,8 @@ game
             --
 -----------------------------------------------------------------------------------
             function actualESP(obj)
-                for i = 0, 5 do
+
+                for i = 0, 5 do
                     surface = Instance.new("SurfaceGui", obj) --//Creates the
 SurfaceGui
                     surface.Face = Enum.NormalId[faces[i + 1]] --//Adjusts the Face
@@ -2588,7 +2631,8 @@ character arent nil.
                      if checkPart(v) then
                          actualESP(v)
                      end
-                  end
+
+                  end
                   if HEALTHBAR_ACTIVATED then --//If the user decided to
                       createHealthbar(c:WaitForChild("Torso")) --//Calls the function
 of the creation
@@ -2647,7 +2691,8 @@ uiSecs.main:addToggle(
     false,
     function()
         if state == true then
-            local A_1   = {
+
+            local A_1   = {
                 [1] =   getrenv()._G.Pass,
                 [2] =   "PerfectBlocking",
                 [3] =   true
@@ -2705,7 +2750,8 @@ game:GetService("ReplicatedStorage").Remotes.FriskMoves
          )
     end
 )
-uiSecs.main:addKeybind(
+
+uiSecs.main:addKeybind(
     "Teleportation(Lock On)",
     nil,
     function()
@@ -2764,20 +2810,7 @@ pairs(game.Players.LocalPlayer.Character:GetChildren()) do
 
         spawn(
             function()
-                repeat
-                    wait()
-                    for _, v in
-pairs(game.Players.LocalPlayer.Character:GetChildren()) do
-                        if v.Name == "DrainStamina" then
-                            v:Destroy()
-                        end
-                    end
-                until false
-            end
-        )
 
-        spawn(
-            function()
                 repeat
                     wait()
                     for _, v in
@@ -2823,7 +2856,22 @@ pairs(game.Players.LocalPlayer.Character:GetChildren()) do
                 repeat
                     wait()
                     for _, v in
-pairs(game.Players.LocalPlayer.Character:GetChildren()) do
+pairs(game.Players.LocalPlayer.Character:GetChildren()) do
+                        if v.Name == "DrainStamina" then
+                            v:Destroy()
+                        end
+                    end
+                until false
+            end
+        )
+
+        spawn(
+            function()
+                repeat
+                    wait()
+                    for _, v in
+
+pairs(game.Players.LocalPlayer.Character:GetChildren()) do
                         if v.Name == "DrainStamina" then
                             v:Destroy()
                         end
@@ -2882,7 +2930,8 @@ pairs(game.Players.LocalPlayer.Character:GetChildren()) do
                         end
                     end
                 until false
-            end
+
+            end
         )
         spawn(
             function()
@@ -2941,7 +2990,8 @@ pairs(game.Players.LocalPlayer.Character:GetChildren())   do
                 repeat
                     wait()
                     for _, v in
-pairs(game.Players.LocalPlayer.Character:GetChildren()) do
+
+pairs(game.Players.LocalPlayer.Character:GetChildren()) do
                         if v.Name == "DrainSprint" then
                             v:Destroy()
                         end
@@ -3000,7 +3050,8 @@ uiSecs.stuffs:addButton(
         local char = p.Character
         local mouse = p:GetMouse()
         local larm = char["Left Arm"]
-local   rarm = char["Right Arm"]
+
+local   rarm = char["Right Arm"]
 local   lleg = char["Left Leg"]
 local   rleg = char["Right Leg"]
 local   hed = char.HumanoidRootPart
@@ -3059,7 +3110,8 @@ aa3.Scale = v3(0.07, 0.07, 0.07)
 aa3.MeshId = "rbxassetid://2267147917"
 aaa3 = new("Weld", a3)
 aaa3.Part0 = hed
-aaa3.Part1 = a3
+
+aaa3.Part1 = a3
 aaa3.C0 = CFrame.Angles(0, math.rad(0), 0)
 
 a4 = new("Part", char)
@@ -3118,7 +3170,8 @@ aa2e.Offset = v3(-5, 2.01, -0.2)
 aa2e.Scale = v3(0.07, 0.07, 0.07)
 aa2e.MeshId = "rbxassetid://2267146284"
 aaa2e = new("Weld", a2e)
-          aaa2e.Part0 = hed
+
+          aaa2e.Part0 = hed
           aaa2e.Part1 = a2e
           aaa2e.C0 = CFrame.Angles(0, math.rad(0), 0)
 
@@ -3177,7 +3230,8 @@ uiSecs.main:addButton(
         game.Workspace.Map.Model["InvisibleWalls"]:Destroy()
     end
 )
-uiSecs.main:addButton(
+
+uiSecs.main:addButton(
     "InfJump",
     function()
         loadstring(game:HttpGet("https://pastebin.com/raw/V5PQy3y0", true))()
@@ -3235,7 +3289,8 @@ game:GetService("ReplicatedStorage").Remotes.Damage:InvokeServer(unpack(args))
 )
 
 uiSecs.main:addButton(
-    "Can chat in menu",
+
+    "Can chat in menu",
     function()
         game.StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.Chat, true)
     end
@@ -3294,7 +3349,8 @@ uiSecs.stuffs:addButton(
             function()
                 repeat
                     wait()
-                    for _, v in
+
+                    for _, v in
 pairs(game.Players.LocalPlayer.PlayerGui:GetChildren()) do
                         if v.Name == "WhiteScreen" then
                             v:Destroy()
@@ -3353,7 +3409,8 @@ uiSecs.stuffs:addToggle(
 
 uiSecs.stuffs:addToggle(
     "IDK's Dark Aura",
-    false,
+
+    false,
     function(state)
         if state == true then
             for _, v in
@@ -3412,7 +3469,8 @@ pairs(game:GetService("ReplicatedStorage").Effects:GetChildren()) do
                     sword2.Anchored = false
                     weld = Instance.new("Weld", sword2)
                     weld.Part0 = sword2
-                    weld.Part1 = char["HumanoidRootPart"]
+
+                    weld.Part1 = char["HumanoidRootPart"]
                     sword2.Name = "CLOWNPINKTRAIL"
                     weld.C0 = CFrame.new(0, 0, -0) * CFrame.Angles(0, 0, 0)
                     sword2.Transparency = 1
@@ -3471,7 +3529,8 @@ pairs(game:GetService("ReplicatedStorage").Effects:GetChildren()) do
                     sword2.Parent = char
                     sword2.Anchored = false
                     weld = Instance.new("Weld", sword2)
-                    weld.Part0 = sword2
+
+                    weld.Part0 = sword2
                     weld.Part1 = char["Right Leg"]
                     sword2.Name = "CLOWNPINKTRAIL"
                     weld.C0 = CFrame.new(0, 0, -0) * CFrame.Angles(0, 0, 0)
@@ -3530,7 +3589,8 @@ pairs(game:GetService("ReplicatedStorage").Effects:GetChildren()) do
                 if v.Name == "CLOWNPINKTRAIL" then
                     v:Destroy()
                 end
-                end
+
+                end
                 for _, v in pairs(game.Players.LocalPlayer.Character:GetChildren()) do
                     if v.Name == "CLOWNPINKTRAIL" then
                         v:Destroy()
@@ -3589,7 +3649,8 @@ pairs(game:GetService("ReplicatedStorage").Effects:GetChildren()) do
 pairs(game:GetService("ReplicatedStorage").Effects:GetChildren()) do
                 if v.Name == "RainbowTrail" then
                     local char = game.Players.LocalPlayer.Character
-                    sword2 = v:Clone()
+
+                    sword2 = v:Clone()
                     sword2.Parent = char
                     sword2.Anchored = false
                     weld = Instance.new("Weld", sword2)
@@ -3648,7 +3709,8 @@ pairs(game:GetService("ReplicatedStorage").Effects:GetChildren()) do
             for _, v in
 pairs(game:GetService("ReplicatedStorage").Effects:GetChildren()) do
                 if v.Name == "RainbowTrail" then
-                            local char = game.Players.LocalPlayer.Character
+
+                            local char = game.Players.LocalPlayer.Character
                             sword2 = v:Clone()
                             sword2.Parent = char
                             sword2.Anchored = false
@@ -3706,7 +3768,8 @@ pairs(game:GetService("ReplicatedStorage").Effects:GetChildren()) do
           end
     end
 )
-uiSecs.stuffs:addToggle(
+
+uiSecs.stuffs:addToggle(
     "Faceless Ultimate Flame Aura",
     false,
     function(state)
@@ -3764,7 +3827,8 @@ uiSecs.stuffs:addToggle(
     function(state)
         if state == true then
             for _, v in pairs(
-game.ReplicatedStorage.Resources.Character.Accessories.Sans.BadTimePlayer.BadTimeEy
+
+game.ReplicatedStorage.Resources.Character.Accessories.Sans.BadTimePlayer.BadTimeEy
 e:GetChildren()
             ) do
                  if v.Name == "Part" then
@@ -3823,7 +3887,8 @@ pairs(game.Players.LocalPlayer.Character.Head:GetChildren()) do
                     v:Destroy()
                 end
             end
-            for _, v in
+
+            for _, v in
 pairs(game.Players.LocalPlayer.Character.Torso:GetChildren()) do
                 if v.Name == "BodyAura" then
                     v:Destroy()
@@ -3882,7 +3947,8 @@ player:FindFirstChild("Left Arm")
 player:FindFirstChild("Right Arm")
             aura:FindFirstChild("Left Leg").BodyAura.Parent =
 player:FindFirstChild("Left Leg")
-            aura:FindFirstChild("Right Leg").BodyAura.Parent =
+
+            aura:FindFirstChild("Right Leg").BodyAura.Parent =
 player:FindFirstChild("Right Leg")
         end
 
@@ -3941,7 +4007,8 @@ uiSecs.stuffs:addButton(
                 v:Destroy()
             end
         end
-    end
+
+    end
 )
 
 uiSecs.stuffs:addButton(
@@ -4000,7 +4067,8 @@ uiSecs.opstuffs:addKeybind(
          player = game.Players.LocalPlayer
          m = player:GetMouse()
          local LockOn = player.Backpack.Main.LockOnScript.LockOn.Value
-        if LockOn then
+
+        if LockOn then
             target = LockOn
             r2 = target.HumanoidRootPart.CFrame
         elseif not LockOn then
@@ -4059,7 +4127,8 @@ game:GetService("ReplicatedStorage").Remotes.CharaMoves
                               v1.D = 1000
                               v1.P = 30000
                               v2 = Instance.new("BodyGyro", v)
-                              fol = Instance.new("Folder", v2)
+
+                              fol = Instance.new("Folder", v2)
                               v2.Name = "Client"
                               v2.MaxTorque = Vector3.new(1, 1, 1) * 10000
                               v2.D = 0
@@ -4118,7 +4187,8 @@ game:GetService("ReplicatedStorage").Remotes.CharaMoves
         detect:Disconnect()
         detect2:Disconnect()
         val:Destroy()
-          _G.cdr = false
+
+          _G.cdr = false
     end
 )
 
@@ -4177,7 +4247,8 @@ do
                                     [1] = getrenv()._G.Pass,
                                     [2] = "Spear",
                                     [3] = "Hit",
-                                      [4] = v,
+
+                                      [4] = v,
                                       [5] = target.Torso.CFrame,
                                       [6] = target.Torso
                                 }
@@ -4236,7 +4307,8 @@ uiSecs.stuffs:addToggle(
             for _, v in pairs(game.ReplicatedStorage.Weapons:GetChildren()) do
                 if v.Name == "Spear" then
                     local char = game.Players.LocalPlayer.Character
-                            sword2 = v:Clone()
+
+                            sword2 = v:Clone()
                             sword2.Parent = char
                             sword2.Spear:Destroy()
                             sword2.Anchored = false
@@ -4295,7 +4367,8 @@ uiSecs.stuffs:addToggle(
           end
     end
 )
-uiSecs.stuffs:addToggle(
+
+uiSecs.stuffs:addToggle(
     "Hate Knife(Updated)",
     false,
     function()
@@ -4353,7 +4426,8 @@ uiSecs.main:addButton(
     "Fly Bind is T",
     function()
         loadstring(game:HttpGet("https://pastebin.com/raw/2DsZ55C9", true))()
-    end
+
+    end
 )
 
 uiSecs.main:addButton(
@@ -4412,7 +4486,8 @@ uiSecs.custom:addButton(
             game:HttpGet("https://raw.githubusercontent.com/LiterallyATrueClown/
 ClownThingies/main/best_one.txt", true)
         )()
-    end
+
+    end
 )
 
 uiSecs.custom5:addButton(
@@ -4471,7 +4546,8 @@ c73dc/raw/1b842a9180b25db81f07aff7c6be1621c1663c5d/face",
             )
         )()
     end
-)
+
+)
 
 uiSecs.custom4:addButton(
     "True Bad Time Sans",
@@ -4530,7 +4606,8 @@ uiSecs.place1:addDropdown(
 )
 
 uiSecs.place1:addButton(
-    "Teleport to that place",
+
+    "Teleport to that place",
     function()
          if worldtp == "Secret house" then
              game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame =
@@ -4589,7 +4666,8 @@ uiSecs.place1:addButton(
                  CFrame.new(-206.342285, 185.708115, -304.879242, 1, 0, 0, 0, 1, 0,
 0, 0, 1)
          end
-          if worldtp == "Top Of The Tree In The Mountain" then
+
+          if worldtp == "Top Of The Tree In The Mountain" then
               game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame =
                   CFrame.new(-206.342285, 185.708115, -304.879242, 1, 0, 0, 0, 1, 0,
 0, 0, 1)
@@ -4648,7 +4726,8 @@ Omori_on_frisk.txt",
 
 uiSecs.custom:addButton(
     "Aubrey",
-    function()
+
+    function()
         loadstring(
             game:HttpGet(
 
@@ -4707,7 +4786,8 @@ uiSecs.custom:addButton(
     function()
         loadstring(
             game:HttpGet(
-"https://gist.githubusercontent.com/LiterallyATrueClown/dcf1d2cba3e41aba065d821726e
+
+"https://gist.githubusercontent.com/LiterallyATrueClown/dcf1d2cba3e41aba065d821726e
 83601/raw/39867393d7659fa48d0ce52ad313684e54bf4e0b/lbpaid",
                 true
             )
@@ -4765,7 +4845,8 @@ uiSecs.custom2:addButton(
 
 "https://gist.githubusercontent.com/LiterallyATrueClown/16c718e1feeeb9ada840ede007e
 80b5a/raw/e5e159a39add912a621a4b2376330c95d87b0647/black%2520goku",
-                    true
+
+                    true
                 )
           )()
     end
@@ -4824,7 +4905,8 @@ uiSecs.custom3:addButton(
 
         game.Players.LocalPlayer.Character.Head.HealthBar.Frame.PName.TextColor3 =
 Color3.fromRGB(250, 0, 0)
-        --Custom LMB
+
+        --Custom LMB
         local player = game:GetService("Players").LocalPlayer
         local MoveAnimations = player.Backpack.Main.XSansMoves.Animations
         local ClickAnimations =
@@ -4882,7 +4964,8 @@ game:GetService("ReplicatedStorage").Remotes.XSansMoves
             function(k)
                 if k == "c" then
                     local A_1 = getrenv()._G.Pass
-                    local A_2 =
+
+                    local A_2 =
 game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
                     local A_3 = {
                         ["HitTime"] = 2.5,
@@ -4941,11 +5024,67 @@ game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
 game:GetService("ReplicatedStorage").Sounds.Spin,
                         ["Velocity"] = Vector3.new(0, 0, 2),
                         ["CombatInv"] = true,
-                        ["Damage"] = 5
+
+                        ["Damage"] = 5
                     }
                     local Event =
 game:GetService("ReplicatedStorage").Remotes.Damage
                     Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 2,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Spin,
+                        ["Velocity"] = Vector3.new(0, 0, 2),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 5
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 2,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Spin,
+                        ["Velocity"] = Vector3.new(0, 0, 2),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 5
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 2,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Spin,
+                        ["Velocity"] = Vector3.new(0, 0, 2),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 5
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+
                     local A_1 = getrenv()._G.Pass
                     local A_2 =
 game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
@@ -5000,66 +5139,13 @@ game:GetService("ReplicatedStorage").Sounds.Spin,
                     local Event =
 game:GetService("ReplicatedStorage").Remotes.Damage
                     Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 2,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Spin,
-                        ["Velocity"] = Vector3.new(0, 0, 2),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 5
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
                     local A_1 = getrenv()._G.Pass
                     local A_2 =
 game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
                     local A_3 = {
                         ["HitTime"] = 2,
+
                         ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Spin,
-                        ["Velocity"] = Vector3.new(0, 0, 2),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 5
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 2,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Spin,
-                        ["Velocity"] = Vector3.new(0, 0, 2),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 5
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 2,
-                        ["Type"] = "Normal",
                         ["HitEffect"] = "LightHitEffect",
                         ["HurtAnimation"] =
 game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
@@ -5118,7 +5204,8 @@ game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
                         ["HurtAnimation"] =
 game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
                         ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Spin,
+
+game:GetService("ReplicatedStorage").Sounds.Spin,
                         ["Velocity"] = Vector3.new(0, 0, 70),
                         ["CombatInv"] = true,
                         ["Damage"] = 5
@@ -5177,7 +5264,8 @@ game:GetService("ReplicatedStorage").Sounds.Knockback,
                         }
                         local Event =
 game:GetService("ReplicatedStorage").Remotes.Damage
-                        Event:InvokeServer(A_1, A_2, A_3)
+
+                        Event:InvokeServer(A_1, A_2, A_3)
                         wait(1)
                         local A_1 = getrenv()._G.Pass
                         local A_2 =
@@ -5236,7 +5324,8 @@ game:GetService("ReplicatedStorage").Remotes.Damage
                     local Anim = Instance.new("Animation")
                     Anim.AnimationId = "rbxassetid://4910106480"
                     local k =
-game.Players.LocalPlayer.Character.Humanoid:LoadAnimation(Anim)
+
+game.Players.LocalPlayer.Character.Humanoid:LoadAnimation(Anim)
                     k:Play()
                     k:AdjustSpeed(1)
                     local A_1 = getrenv()._G.Pass
@@ -5295,7 +5384,8 @@ game:GetService("ReplicatedStorage").Remotes.Damage
                     local A_2 =
 game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
                     local A_3 = {
-                        ["HitTime"] = 1,
+
+                        ["HitTime"] = 1,
                         ["Type"] = "Knockback",
                         ["HitEffect"] = "LightHitEffect",
                         ["HurtAnimation"] =
@@ -5354,7 +5444,8 @@ game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
                         ["HurtAnimation"] =
 game:GetService("ReplicatedStorage").Animations.HurtAnimations.Knockback3,
                         ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Knockback,
+
+game:GetService("ReplicatedStorage").Sounds.Knockback,
                         ["Velocity"] = Vector3.new(0, -50, 0),
                         ["CombatInv"] = true,
                         ["Damage"] = 20
@@ -5413,186 +5504,7 @@ game:GetService("ReplicatedStorage").Sounds.Punch,
                         ["Damage"] = 3
                     }
                     local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 1,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Punch,
-                        ["Velocity"] = Vector3.new(0, -0.1, 0),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 3
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 1,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Punch,
-                        ["Velocity"] = Vector3.new(0, -0.1, 0),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 3
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 1,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Punch,
-                        ["Velocity"] = Vector3.new(0, -0.1, 0),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 3
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 1,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Punch,
-                        ["Velocity"] = Vector3.new(0, -0.1, 0),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 3
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 1,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Punch,
-                        ["Velocity"] = Vector3.new(0, -0.1, 0),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 3
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 1,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Punch,
-                        ["Velocity"] = Vector3.new(0, -0.1, 0),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 3
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 1,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Punch,
-                        ["Velocity"] = Vector3.new(0, -0.1, 0),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 3
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 1,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Punch,
-                        ["Velocity"] = Vector3.new(0, -0.1, 0),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 3
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 1,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Punch,
-                        ["Velocity"] = Vector3.new(0, -0.1, 0),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 3
-                    }
-                    local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
-                    Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
-                    local A_2 =
-game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
-                    local A_3 = {
-                        ["HitTime"] = 1,
-                        ["Type"] = "Normal",
-                        ["HitEffect"] = "LightHitEffect",
-                        ["HurtAnimation"] =
-game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
-                        ["Sound"] =
-game:GetService("ReplicatedStorage").Sounds.Punch,
-                        ["Velocity"] = Vector3.new(0, -0.1, 0),
-                        ["CombatInv"] = true,
-                        ["Damage"] = 3
-                    }
-                    local Event =
+
 game:GetService("ReplicatedStorage").Remotes.Damage
                     Event:InvokeServer(A_1, A_2, A_3)
                     local A_1 = getrenv()._G.Pass
@@ -5649,7 +5561,191 @@ game:GetService("ReplicatedStorage").Sounds.Punch,
                     local Event =
 game:GetService("ReplicatedStorage").Remotes.Damage
                     Event:InvokeServer(A_1, A_2, A_3)
-                    local A_1 = getrenv()._G.Pass
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+
+                    local A_3 = {
+                        ["HitTime"] = 1,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Punch,
+                        ["Velocity"] = Vector3.new(0, -0.1, 0),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 3
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 1,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Punch,
+                        ["Velocity"] = Vector3.new(0, -0.1, 0),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 3
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 1,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Punch,
+                        ["Velocity"] = Vector3.new(0, -0.1, 0),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 3
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 1,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Punch,
+                        ["Velocity"] = Vector3.new(0, -0.1, 0),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 3
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 1,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Punch,
+                        ["Velocity"] = Vector3.new(0, -0.1, 0),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 3
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 1,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Punch,
+                        ["Velocity"] = Vector3.new(0, -0.1, 0),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 3
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 1,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Punch,
+                        ["Velocity"] = Vector3.new(0, -0.1, 0),
+                        ["CombatInv"] = true,
+
+                        ["Damage"] = 3
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 1,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Punch,
+                        ["Velocity"] = Vector3.new(0, -0.1, 0),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 3
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 1,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Punch,
+                        ["Velocity"] = Vector3.new(0, -0.1, 0),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 3
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+                    local A_1 = getrenv()._G.Pass
+                    local A_2 =
+game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
+                    local A_3 = {
+                        ["HitTime"] = 1,
+                        ["Type"] = "Normal",
+                        ["HitEffect"] = "LightHitEffect",
+                        ["HurtAnimation"] =
+game:GetService("ReplicatedStorage").Animations.HurtAnimations.SlideOnGround,
+                        ["Sound"] =
+game:GetService("ReplicatedStorage").Sounds.Punch,
+                        ["Velocity"] = Vector3.new(0, -0.1, 0),
+                        ["CombatInv"] = true,
+                        ["Damage"] = 3
+                    }
+                    local Event =
+game:GetService("ReplicatedStorage").Remotes.Damage
+                    Event:InvokeServer(A_1, A_2, A_3)
+
+                    local A_1 = getrenv()._G.Pass
                     local A_2 =
 game:GetService("Players").LocalPlayer.Backpack.Main.LockOnScript.LockOn.Value
                     local A_3 = {
@@ -5708,7 +5804,8 @@ game:GetService("ReplicatedStorage").Remotes.Damage
                     local A_1 = {
                         [1] = getrenv()._G.Pass,
                         [2] = "Blocking",
-                        [3] = true
+
+                        [3] = true
                     }
                     local Event =
 game:GetService("ReplicatedStorage").Remotes.Functions
@@ -5767,7 +5864,8 @@ game:GetService("ReplicatedStorage").Remotes.Events
                         [1] = getrenv()._G.Pass,
                         [2] = "Chatted",
                         [3] = "I can already feel my powers returning.",
-                        [4] = Color3.new(1, 0, 0)
+
+                        [4] = Color3.new(1, 0, 0)
                     }
                     local Event =
 game:GetService("ReplicatedStorage").Remotes.Events
@@ -5826,7 +5924,8 @@ game:GetService("ReplicatedStorage").Remotes.Damage
         --Throw up
 
         local mouse = game.Players.LocalPlayer:GetMouse()
-        mouse.KeyDown:Connect(
+
+        mouse.KeyDown:Connect(
             function(k)
                 if k == "p" then
                     local mouse = game.Players.LocalPlayer:GetMouse()
@@ -5885,7 +5984,8 @@ game:GetService("ReplicatedStorage").Remotes.Damage
         mouse.KeyDown:Connect(
             function(k)
                 if k == "p" then
-                    local mouse = game.Players.LocalPlayer:GetMouse()
+
+                    local mouse = game.Players.LocalPlayer:GetMouse()
                     mouse.KeyDown:Connect(
                         function(k)
                             if k == "v" then
@@ -5944,7 +6044,8 @@ game:GetService("ReplicatedStorage").Sounds.Knockback,
                                     ["Damage"] = 40
                                 }
                                 local Event =
-game:GetService("ReplicatedStorage").Remotes.Damage
+
+game:GetService("ReplicatedStorage").Remotes.Damage
                                 Event:InvokeServer(A_1, A_2, A_3)
                             end
                         end
@@ -5999,11 +6100,12 @@ ClownThingies/main/firmare.txt", true)
     end
 )
 
-uiSecs.Credit:addButton("Creator: Best Clown Ever#8417")
-uiSecs.Credit:addButton("Helper: Reaper-_-#1829, tobe#2046")
-uiSecs.Credit:addButton("DM Best Clown Ever#8417 if bugs or errors")
-venyx:SelectPage(venyx.pages[1], true)
-local theme = venyx:addPage("Ui Change", 5012544693)
+uiSecs.Credit:addButton("ZYKEV ROBLOX")
+uiSecs.Credit:addButton("Creator / Copyright: Hoàng Đình Vũ")
+uiSecs.Credit:addButton("UI Theme: Liquid Glass Inspired")
+
+venyx:SelectPage(venyx.pages[1], true)
+local theme = venyx:addPage("Appearance", 5012544693)
 local colors = theme:addSection("Color", 5012544693)
 
 for theme, color in pairs(themes) do
@@ -6025,3 +6127,4 @@ section1:addKeybind(
         venyx:toggle()
     end
 )
+
